@@ -1,7 +1,6 @@
 <body>
 <h1>Genome Analysis Project Plan</h1>
 <h2>Paper: Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”
-<br>Name: Cecilia Andersson
 </h2>
 
 
