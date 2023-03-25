@@ -32,31 +32,7 @@ In order to do this, we will perform a metagenomic analysis on the microorganism
 
 <details>
 <summary>
-<h3> Software Overview </h3>
-</summary>
-<ul style="list-style-type:square">
-<li> <strong>FastQC:</strong> 
-</li>
-<li> <strong>Trimmomatic:</strong>
-</li>
-<li> <strong>Megahit:</strong>
-</li>
-<li> <strong>Metabat:</strong>
-</li>
-<li> <strong>CheckM / Quast:</strong>
-</li>
-<li> <strong>PhyloPhlan:</strong>
-</li>
-<li> <strong>Prokka:</strong>
-</li>
-<li> <strong>HtSeq / Dseq2:</strong>
-</li>
-</ul>
-</details>
-
-<details>
-<summary>
-<h3> Main Steps of Study </h3>
+<h3> Main Steps of Study & Software </h3>
 </summary>
 
 
@@ -148,11 +124,11 @@ In order to do this, we will perform a metagenomic analysis on the microorganism
 <h4> Quality check of binning</h4>
 </summary>
 
-**Purpose:**      
-**Program:** CheckM (binning)  
+**Purpose:** *To assess quality of bins, as well as genome quality by comparing to taxonomy/ref genome data*      
+**Program:** CheckM (binning) [manual](https://github.com/Ecogenomics/CheckM/wiki/Overview)  
 **Est. Time:** ~2h (2 cores)   
-**Input Data:**  
-**Output Data:**  
+**Input Data:** Binned genes in fasta format (fna ending!)   
+**Output Data:** Variety: output report and downloadable QC files [example](https://kbase.us/applist/apps/kb_Msuite/run_checkM_lineage_wf/release)  
 **Parameters:**  
 
 </details>
@@ -162,11 +138,11 @@ In order to do this, we will perform a metagenomic analysis on the microorganism
 <h4>Functional annotation</h4>
 </summary>
 
-**Purpose:**      
-**Program:** Prokka     
+**Purpose:** *"PROKKA automates the process of locating open reading frames (ORFs) and RNA regions on contigs, translating ORFs to protein sequences, searching for protein homologs and producing standard output files."* [source](https://metagenomics-workshop.readthedocs.io/en/2014-11-uppsala/functional-annotation/prokka.html)      
+**Program:** Prokka [manual](https://github.com/tseemann/prokka)     
 **Est. Time:** ~1h (2 cores)  
-**Input Data:**  
-**Output Data:**  
+**Input Data:** Assembly data in fasta format  
+**Output Data:** Tab-delimited file of genome annotations (GFF); Genbank file (GBK)   
 **Parameters:**  
 
 </details>
@@ -176,11 +152,11 @@ In order to do this, we will perform a metagenomic analysis on the microorganism
 <h4>RNA Mapping</h4>
 </summary>
 
-**Purpose:**      
-**Program:** BWA   
+**Purpose:** *Mapping reads to reference genomes*      
+**Program:** BWA [manual](https://github.com/lh3/bwa), [tutorial](https://bio-bwa.sourceforge.net/bwa.shtml#4)   
 **Est. Time:** ~6h (2 cores)  
-**Input Data:**  
-**Output Data:**  
+**Input Data:** Fasta format alignment file? Fastq format paired-end reads?  
+**Output Data:** SAM file (sequence alignment map) [more info](https://samtools.sourceforge.net/)  
 **Parameters:**  
 
 </details>
@@ -190,11 +166,11 @@ In order to do this, we will perform a metagenomic analysis on the microorganism
 <h4>Phylogenetic placement of bins</h4>
 </summary>
 
-**Purpose:**      
-**Program:** PhyloPhlan   
+**Purpose:** *Reconstructing phylogenies of prokaryotes, "PhyloPhlAn can assign both genomes and metagenome-assembled genomes (MAGs) to species-level genome bins (SGBs)."*       
+**Program:** PhyloPhlan [reference/manual](https://github.com/biobakery/phylophlan)  
 **Est. Time:** ~6h (2 cores)  
-**Input Data:**  
-**Output Data:**  
+**Input Data:** Assembly fasta files  
+**Output Data:** Treefiles(?)  
 **Parameters:**  
 
 </details>
@@ -204,11 +180,11 @@ In order to do this, we will perform a metagenomic analysis on the microorganism
 <h4> Analysis of expression of different bins</h4>
 </summary>
 
-**Purpose:** *Counting mapped reads (Differential expression cannot be performed because the data will not have enough statistical power)*      
-**Program:** HTseq   
+**Purpose:** *Counting and comparing mapped reads (Differential expression cannot be performed because the data will not have enough statistical power)*      
+**Program:** HTseq [manual](https://htseq.readthedocs.io/en/master/)   
 **Est. Time:** ?  
-**Input Data:**  
-**Output Data:**  
+**Input Data:** GTF file [tutorial](https://htseq.readthedocs.io/en/master/counting.html#counting)  
+**Output Data:** txt file  
 **Parameters:**  
 
 </details>
