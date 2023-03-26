@@ -1,0 +1,2 @@
+Thrash, J.C., et al. (2017). Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”. *American Society for Microbiology, 8*(5), [doi:10.1128/mBio.01017-17](https://doi.org/10.1128/mBio.01017-17)
+ 
