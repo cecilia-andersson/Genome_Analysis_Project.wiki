@@ -8,7 +8,7 @@
 
 
 Studying the factors which contribute to the seasonally occurring hypoxic "dead zone" in the northern Gulf of Mexico (nGOM) is integral to finding and proposing solutions to manage it. These seasonal "dead zones" occur when bacterioplankton and other small organisms use dissolved oxygen to metabolize the large amounts dead algae following an algal bloom, so it is important to characterize these (often unculturable) microorganisms, as well as their metabolic pathways contributing to this environmental depletion of dissolved oxygen (DO).
-In order to do this, we will perform a metagenomic analysis on the microorganisms -- assemble genomes to identify distinct species, annotate the genomes, and use transcriptome analyses to predict metabolic pathways.
+In order to do this, I will perform a metagenomic analysis on the microorganisms from two of the six collection site locations used in this paper -- I will assemble and bin genomes to identify distinct species, perform functional annotation on the sequences, and use transcriptome analyses to predict metabolic pathways.
 
 
 <details>
@@ -16,6 +16,8 @@ In order to do this, we will perform a metagenomic analysis on the microorganism
 <h3> Data Overview </h3>
 </summary>
 <ul>
+<li> <strong>SRA accession:</strong> SAMN05791315 to SAMN05791320 (DNA) and SAMN05791321 to SAMN05791326 (RNA). [link](https://www.ncbi.nlm.nih.gov/sra/?term=SAMN05791315)   
+</li>
 <li> <strong>Collection site background:</strong>  Precise location of sites, DO levels, and nutrient content will be included when I access site data.  
 </li>
 <li> <strong>Initial sample types:</strong> Genomic DNA and total RNA  
