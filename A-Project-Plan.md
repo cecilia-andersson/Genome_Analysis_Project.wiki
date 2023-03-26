@@ -16,7 +16,7 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 <h3> Data Overview </h3>
 </summary>
 <ul>
-<li> <strong>SRA accession:</strong> SAMN05791315 to SAMN05791320 (DNA) and SAMN05791321 to SAMN05791326 (RNA). [link](https://www.ncbi.nlm.nih.gov/sra/?term=SAMN05791315)   
+<li> <strong>SRA accession:</strong> SAMN05791315 to SAMN05791320 (DNA) and SAMN05791321 to SAMN05791326 (RNA)       
 </li>
 <li> <strong>Collection site background:</strong>  Precise location of sites, DO levels, and nutrient content will be included when I access site data.  
 </li>
