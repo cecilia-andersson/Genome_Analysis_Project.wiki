@@ -88,7 +88,7 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 **Est. Time:** ~6h (2 cores)  
 **Input Data:** Two paired-end fastq files (compressed .gz ok)  
 **Output Data:** Assembled contigs in fasta file   
-**Parameters:**  
+**Parameters:** Use “--kmin-1pass” to reduce memory usage or it will crash in UPPMAX   
 
 </details>
 
