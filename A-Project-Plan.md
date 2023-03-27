@@ -1,15 +1,39 @@
 <body>
 <h1>Genome Analysis Project Plan</h1>
-<h2> Paper: Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”     
+<h2> Paper: Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”
+<br> Thrash, J. Cameron <em>et al.</em> (2017)     
 </h2> 
 
 <h3> Purpose of Study </h3>
 
+<em>This study relies on data and methods from the 2017 [paper](https://journals.asm.org/doi/10.1128/mBio.01017-17) listed above.</em>
 
 Studying the factors which contribute to the seasonally occurring hypoxic "dead zone" in the northern Gulf of Mexico (nGOM) is integral to finding and proposing solutions to manage it. These seasonal "dead zones" occur when bacterioplankton and other small organisms use dissolved oxygen to metabolize the large amounts dead algae following an algal bloom, so it is important to characterize these (often unculturable) microorganisms, as well as their metabolic pathways contributing to this environmental depletion of dissolved oxygen (DO).
-In order to do this, I will perform a metagenomic analysis on the microorganisms from two of the six collection site locations used in this 2017 paper -- I will assemble and bin genomes to identify distinct species, perform functional annotation on the sequences, and use transcriptome analyses to predict metabolic pathways.
+In order to do this, I will perform a metagenomic analysis on the microorganisms from two of the six collection site locations used in this 2017 paper -- I will assemble and bin genomes to identify distinct species, perform functional annotation on the sequences to identify genes linked to metabolism, and use transcriptome analyses to predict metabolic pathways.
 
 <h3>Project Goals</h3>
+<ul>
+<li>Assemble metagenome</li>
+<li>Phylogenetic placement of bins</li>
+<li>Functional annotation</li>
+<li>Expression analysis</li>
+</ul>
+
+<h3> Project Timeline </h3>
+
+| Projected Date | Analysis | Prep Time | Run Time | Total Time | Completed? |
+| --- | --- | --- | --- | --- | --- |
+| 2023-03-31 | Pre-Processing | 1h | 1h | 2h | No |
+| 2023-04-07 | **Assembly + QC** | 3h | 7h | **10h** | No |
+| 2023-04-14 | Binning + QC | 2h | 2.5h | 4.5h | No |
+| 2023-04-14 | Annotation | 1.5h | 1h | 2.5h | No |
+| 2023-04-21 | **Mapping** | 2h | 6h | **8h** | No |
+| 2023-04-28 | **Phylogeny** | 2h | 6h | **8h** | No |
+| 2023-05-05 | Expression Analysis | 2h | 1h | 3h | No |
+| 2023-05-12 | Extra Analysis (TBD) | ?h | ?h | ?h | No |
+| 2023-05-15 | Extra Analysis (TBD) | ?h | ?h | ?h | No |
+
+<em>**Bolded: predicted bottleneck**</em>
 
 
 <details>
@@ -17,17 +41,21 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 <h3> Data Overview </h3>
 </summary>
 <ul>
-<li> <strong>SRA accession:</strong> SAMN05791315 to SAMN05791320 (DNA) and SAMN05791321 to SAMN05791326 (RNA)       
-</li>
 <li> <strong>Collection site background:</strong>  Precise location of sites, DO levels, and nutrient content will be included when I access site data.  
 </li>
-<li> <strong>Initial sample types:</strong> Genomic DNA and total RNA  
+
+| Accession No. (DNA, RNA) | Site | Lat (N) | Lon (E) | DO (umol/kg) | Chla (ug/L)* | PO4 (uM) | Si(OH)4 (uM) | NO3 (uM) | NO2 (uM) | NH4 (uM) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SAMN05791315, SAMN05791321 | D1, oxic | 28.9833 | -90.8333 | 131.71 | 0.93 | 0.58 | 9.09 | 3.97 | 0.84 | 5.76 |
+| SAMN05791317, SAMN05791323  | D3, hypoxic | 28.7167 | -90.8333 | 12.79 | 0.66 | 1.9 | 30.46 | 13.88 | 0.86 | 2.39 |
+
+*Chlorophyll A concentration is used as a measure of phytoplankton in the water
+
+<li> <strong>Sequencing:</strong> Illumina HiSeq 2000 WGS paired-end  
 </li>
-<li> <strong>Processed sample types:</strong> Genomic DNA and cDNA (from mRNA only)  
+<li> <strong>Sample collection:</strong> Saltwater samples were collected from two sites (one oxic, one hypoxic) in the northern Gulf of Mexico. From these samples, DNA and RNA were extracted and purified. DNA quantity was determined, and RNA quality was measured. RNA with RNA Integrity Number (16s/23s rRNA) less than 8 was discarded and ribosomal RNA was removed, leaving only mRNA. This mRNA was then reverse transcribed to cDNA prior to sequencing.  
 </li>
-<li> <strong>Sample collection:</strong> Saltwater samples were collected from two sites (one with normal DO levels, one with low DO levels) in the northern Gulf of Mexico. From these samples, DNA and RNA were extracted and purified. DNA quantity was determined, and RNA quality was measured. RNA with RNA Integrity Number (16s/23s rRNA) less than 8 was discarded and ribosomal RNA was removed, leaving only mRNA. This mRNA was then reverse transcribed to cDNA prior to sequencing.  
-</li>
-<li> <strong>Illumina sequencing:</strong> Genomic DNA and cDNA sequenced separately, producing 100bp paired-end reads for fragments sized 180bp.  
+<li> <strong>Illumina sequencing:</strong> Genomic DNA and RNA-seq cDNA sequenced separately, producing 100bp paired-end reads for fragments sized 180bp.  
 </li>
 </ul>
 </details>
@@ -40,7 +68,7 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 
 <details>
 <summary>
-<h4 align="center">Reads quality check (pre-trimmed)</h4>
+<h4>Reads quality check (performed before and after trimming)</h4>
 </summary>   
 
 **Purpose:** *To assess quality of DNA and RNA reads, and identify low-quality reads for trimming*  
@@ -62,20 +90,6 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 **Input Data:** Illumina fastq files, including gzip (.gz) and bzip2 (.bz2) compressed files   
 **Output Data:** Paired (fwd) fastq, Paired (rev) fastq, Unpaired (fwd) fastq, Unpaired (rev) fastq  
 **Parameters:** 
-
-</details>
-
-<details>
-<summary>
-<h4>Reads quality check (post-trimming)</h4>
-</summary>
-
-**Purpose:** *To assess the quality of mRNA and DNA reads after trimming*      
-**Program:** FastQC    
-**Est. Time:** ~15 min  
-**Input Data:** DNA and RNA sequence files (Illumina Fastq)  
-**Output Data:** HTML file and .zip file  
-**Parameters:**  
 
 </details>
 
