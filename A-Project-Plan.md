@@ -1,14 +1,15 @@
 <body>
 <h1>Genome Analysis Project Plan</h1>
-<h2>Paper: Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”
-</h2>
-
+<h2> Paper: Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”     
+</h2> 
 
 <h3> Purpose of Study </h3>
 
 
 Studying the factors which contribute to the seasonally occurring hypoxic "dead zone" in the northern Gulf of Mexico (nGOM) is integral to finding and proposing solutions to manage it. These seasonal "dead zones" occur when bacterioplankton and other small organisms use dissolved oxygen to metabolize the large amounts dead algae following an algal bloom, so it is important to characterize these (often unculturable) microorganisms, as well as their metabolic pathways contributing to this environmental depletion of dissolved oxygen (DO).
-In order to do this, I will perform a metagenomic analysis on the microorganisms from two of the six collection site locations used in this paper -- I will assemble and bin genomes to identify distinct species, perform functional annotation on the sequences, and use transcriptome analyses to predict metabolic pathways.
+In order to do this, I will perform a metagenomic analysis on the microorganisms from two of the six collection site locations used in this 2017 paper -- I will assemble and bin genomes to identify distinct species, perform functional annotation on the sequences, and use transcriptome analyses to predict metabolic pathways.
+
+<h3>Project Goals</h3>
 
 
 <details>
@@ -155,7 +156,7 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 
 **Purpose:** *Mapping reads to reference genomes*      
 **Program:** BWA [manual](https://github.com/lh3/bwa), [tutorial](https://bio-bwa.sourceforge.net/bwa.shtml#4)   
-**Est. Time:** ~6h (2 cores)  
+**Est. Time:** ~6h (2 cores)   
 **Input Data:** Fasta format alignment file? Fastq format paired-end reads?  
 **Output Data:** SAM file (sequence alignment map) [more info](https://samtools.sourceforge.net/)  
 **Parameters:**  
