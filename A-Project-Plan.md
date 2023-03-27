@@ -51,11 +51,9 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 
 *Chlorophyll A concentration is used as a measure of phytoplankton in the water
 
-<li> <strong>Sequencing:</strong> Illumina HiSeq 2000 WGS paired-end  
-</li>
 <li> <strong>Sample collection:</strong> Saltwater samples were collected from two sites (one oxic, one hypoxic) in the northern Gulf of Mexico. From these samples, DNA and RNA were extracted and purified. DNA quantity was determined, and RNA quality was measured. RNA with RNA Integrity Number (16s/23s rRNA) less than 8 was discarded and ribosomal RNA was removed, leaving only mRNA. This mRNA was then reverse transcribed to cDNA prior to sequencing.  
 </li>
-<li> <strong>Illumina sequencing:</strong> Genomic DNA and RNA-seq cDNA sequenced separately, producing 100bp paired-end reads for fragments sized 180bp.  
+<li> <strong>Illumina HiSeq 2000 Whole-Genome Sequencing:</strong> Genomic DNA and RNA-seq cDNA sequenced separately, producing 100bp paired-end reads for fragments sized 180bp.  
 </li>
 </ul>
 </details>
