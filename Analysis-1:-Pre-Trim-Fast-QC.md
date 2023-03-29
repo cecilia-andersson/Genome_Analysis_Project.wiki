@@ -1,12 +1,16 @@
-<h2>Date: 2023-XX-XX</h2>
+<h2>Date: 2023-29-03</h2>
 
 <h3>Methods</h3>
+1. Copied soft link to data into folder
+2. Ran fastqc, took about 5 minutes
 
 <h3>Results</h3>
 <ul>
 <li><strong>Data Quality:</strong>
 </li>
 </ul>
+
+| Sample | | |
 
 <h3>Discussion</h3>
 <ul>
