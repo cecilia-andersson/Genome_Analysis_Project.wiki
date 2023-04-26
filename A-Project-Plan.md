@@ -24,7 +24,7 @@ In order to do this, I will perform a metagenomic analysis on the microorganisms
 | Projected Date | Analysis | Prep Time | Run Time | Total Time | Completed? |
 | --- | --- | --- | --- | --- | --- |
 | 2023-03-31 | Pre-Processing | 1h | 1h | 2h | Yes |
-| 2023-04-07 | **Assembly + QC** | 3h | 7h | **10h** | No |
+| 2023-04-07 | **Assembly + QC** | 3h | 7h | **10h** | Yes |
 | 2023-04-14 | Binning + QC | 2h | 2.5h | 4.5h | No |
 | 2023-04-14 | Annotation | 1.5h | 1h | 2.5h | No |
 | 2023-04-21 | **Mapping** | 2h | 6h | **8h** | No |
