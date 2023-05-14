@@ -21,8 +21,8 @@ A <strong>contig</strong> is a series of overlapping reads which combine into an
 - What is the difference between a ‘contig’ and a ‘scaffold’?
 A <strong>scaffold</strong> is a set of contigs assembled in part by identifying and lining up overlapping contigs. In some procedures, long read sequencing reads may alternatively be used as a scaffold, rather than an assembly of contigs from short read sequencing.
 
-- What are the k-mers? What k-mer(s) should you use? What are the problems and
-benefits of choosing a small kmer? And a big k-mer?
+- <u>What are the k-mers? What k-mer(s) should you use? What are the problems and
+benefits of choosing a small kmer? And a big k-mer?</u>
 <strong>K-mers</strong> are base sequences of a particular (k) length; for example, 3-mers would be ATC, ATG, ATT, ATA, ACC, ACT, ACG, ACA, etc. The size of k-mer you use is determined by balancing 
 Pros and cons of choosing a small kmer:
 Pros and cons of choosing a big kmer:
