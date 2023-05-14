@@ -9,3 +9,13 @@ projects?
 relate to the type of sequencing data you are mapping?
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
+
+Post-Mapping Analyses:
+To think about:
+- What is the structure of a SAM file, and how does it relate to a BAM file?
+- What is the structure of vcf and bcf files?
+- How many SNPs and INDELs do you get?
+- How is the quality of those variants?
+- What is the difference between the variant quality, the mapping quality and the
+fastq quality?
+- How are these variantes distributed along the genome?
