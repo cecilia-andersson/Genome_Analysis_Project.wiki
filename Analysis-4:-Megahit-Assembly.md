@@ -10,18 +10,32 @@
 To think about:
 - What information can you get from the plots and reports given by the assembler (if
 you get any)?
+
 - What intermediate steps generate informative output about the assembly?
+
 - How many contigs do you expect? How many do you obtain?
+
 - What is the difference between a ‘contig’ and a ‘unitig’?
+A <strong>contig</strong> is a series of overlapping reads which combine into an a continuous sequence longer than the individual reads themselves. Like a contig, a <strong>unitig</strong> is a series of overlapping read fragments, but one in which these overlaps are certain (ie. there are no alternate ways the reads may be overlapped). In this sense, a unitig can be understood as a correctly aligned part of a contig.
+
 - What is the difference between a ‘contig’ and a ‘scaffold’?
+A <strong>scaffold</strong> is a set of contigs assembled in part by identifying and lining up overlapping contigs. In some procedures, long read sequencing reads may alternatively be used as a scaffold, rather than an assembly of contigs from short read sequencing.
+
 - What are the k-mers? What k-mer(s) should you use? What are the problems and
 benefits of choosing a small kmer? And a big k-mer?
+<strong>K-mers</strong> are base sequences of a particular (k) length; for example, 3-mers would be ATC, ATG, ATT, ATA, ACC, ACT, ACG, ACA, etc. The size of k-mer you use is determined by balancing 
+Pros and cons of choosing a small kmer:
+Pros and cons of choosing a big kmer:
+
 -Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+
 - How different do different assemblers perform for the same data?
+
 - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
 <h4>Quality measure using QUAST</h4>
+
 To think about:
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the
 quality of your assembly? Which measure is the best to summarize the quality of
