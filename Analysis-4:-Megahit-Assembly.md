@@ -11,6 +11,12 @@ To think about:
 - <u>What information can you get from the plots and reports given by the assembler (if
 you get any)?</u>
 
+<i>Kronas final taxonomy chart: gave some preliminary information about species present in the ecosystem-- from the parts of sequences it could identify, it suggested the sequences could belong to the Synechococcus genus, which is a cyanobacteria. <br>  
+Cumulative length plot: <br>
+GC content plot: Shows that the contigs span a pretty wide range of GC content, with some as low as 20% and others as high as 80% GC, and most between 35%-60%. This could have implications for other analyses**? <br>  
+
+ </i>
+
 - <u>What intermediate steps generate informative output about the assembly?</u>
 
 - <u>How many contigs do you expect? How many do you obtain?</u>
