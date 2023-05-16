@@ -1,5 +1,9 @@
 <h3>Methods</h3>
 
+First, I made a depth.txt file using BWA-MEM and samtools to use when binning with MetaBat. To do this, I first mapped the contigs from the assembly back to the DNA reads fasta file using BWA-MEM. I then sorted and indexed this using samtools, in a pipe to eliminate the memory-stealing SAM files. To create the actual depth text, I used the 'jgi_summarize_bam_contig_depths' call from MetaBat, which takes the contigs file from the assembly and the sorted mapped reads as inputs. <br>  
+After creating the depth text, I was able to run MetaBat ( using the contigs and depth text.
+
+
 <h3>Results</h3>
 
 <h3>Discussion</h3>
