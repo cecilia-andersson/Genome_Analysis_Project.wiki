@@ -1,10 +1,37 @@
 <h2>Date: 2023-14-04</h2>
 
 <h3>Methods</h3>
+As inputs, I used both forward and reverse read files for each site (sites trimmed separately). The outputs I received were four trimmed fasta files for each location: D1 paired and unpaired (forward and reverse), and D3 paired and unpaired (forward and reverse). <br>  
+<br>  
+Parameters: <br>  
+PE (selected for paired-end reads)<br>  
+ILLUMINACLIP:TruSeq3-PE.fa:2:30:10:2:keepbothreads (to trim Illumina-specific adapters and keep both reads)<br>  
+LEADING: 3 <br>  
+TRAILING: 3<br>  
+MINLEN: 36<br>  
 
 <h3>Results</h3>
+FASTQC Analysis:
+<br>
+<br>
+<img width="639" alt="Screen Shot 2023-05-16 at 4 14 49 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/5937327c-030f-4a54-97e3-0c813b1205db">
+<br>
+D1 Paired forward
+<br>
+<br>
+<img width="661" alt="Screen Shot 2023-05-16 at 4 14 20 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/b19538ec-2aee-4b9b-bc1e-dfe4f80f12c3"><br>  
+
+D3 Paired forward
+<br>
+
 
 <h3>Discussion</h3>
+<i>After selecting to trim low quality reads and some adapter sequences, the overall per base sequence quality plots look much better for each site. (Only an example FASTQC output for the paired forward files are shown here, but this happened for all files) There are still flags for adapter sequences and overrepresented sequences in the files, but as explained in the preprocessing discussion, I will rely on BWA-MEM to take care of these adapter sequences, in the hopes of getting more robust expression analysis.
+</i>
+<br>  
+<br>  
+
+
 <ul>
 <li><strong>How many reads have been discarded after trimming?</strong></li>
 <em>In location D1: 3913 reads. Location D3: 3089 reads.</em>
