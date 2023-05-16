@@ -6,11 +6,11 @@
 
 <h3>Results</h3>
 <ul>
-<li><strong>Data Quality:</strong>
+<li><strong>DNA Quality:</strong>
+</li>
+<li><strong>RNA (untrimmed) Quality:</strong>
 </li>
 </ul>
-
-| Sample | | |
 
 <h3>Discussion</h3>
 <ul>
