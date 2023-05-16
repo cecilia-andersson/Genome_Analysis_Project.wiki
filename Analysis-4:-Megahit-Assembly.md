@@ -1,9 +1,10 @@
 <h2>Date: 2023-14-04</h2>
 
 <h3>Methods</h3>
-
+The DNA assembly was performed using Megahit, with both forward and reverse paired DNA fastq files (from each location) used as inputs. The parameters I used were --kmin-1pass, which reduces the amount of memory used, and --kmin 65, --kmax 105, and --kstep 10, the same as described in the paper's methods. I initially considered using a metagenome-specific set of kmin/kmax/kstep parameters described in the Megahit manual, but after reading about it, I realized it was specific for very complex samples like soil. I would not expect samples from water several meters above the sea floor to have the same level of biodiversity as even seafloor soil samples.
 
 <h3>Results</h3>
+
 
 <h3>Discussion</h3>
 
@@ -44,7 +45,7 @@ Pros and cons of choosing a big kmer: *****
 
 - <u>Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?</u>
-<i>The other letter in the assembly outputs are N's, and N's are placeholders for uncalled bases in a contig.</i>
+<i>Generally the other letter in assembly outputs are N's, and N's are placeholders for uncalled bases in a contig.</i>
 
 <h4>Quality measure using QUAST</h4>
 
