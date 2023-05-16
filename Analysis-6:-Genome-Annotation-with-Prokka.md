@@ -1,3 +1,9 @@
+<h3>Methods</h3>
+
+<h3>Results</h3>
+
+<h3>Discussion</h3>
+
 To think about:
 - What types of features are detected by the software? Which ones are more reliable
 a priori?
