@@ -13,9 +13,15 @@ relate to the type of sequencing data you are mapping?
 Post-Mapping Analyses:
 To think about:
 - What is the structure of a SAM file, and how does it relate to a BAM file?
+<i>A BAM file is a binary version of a SAM file. Though a BAM file is not readable by humans, converting a heavy SAM file to a BAM is necessary to save computing space, and is often the required format for future analyses.</i>
+
 - What is the structure of vcf and bcf files?
+
 - How many SNPs and INDELs do you get?
+
 - How is the quality of those variants?
+
 - What is the difference between the variant quality, the mapping quality and the
 fastq quality?
+
 - How are these variantes distributed along the genome?
