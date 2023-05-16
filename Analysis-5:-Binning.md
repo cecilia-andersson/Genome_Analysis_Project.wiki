@@ -1,3 +1,9 @@
+<h3>Methods</h3>
+
+<h3>Results</h3>
+
+<h3>Discussion</h3>
+
 To think about:
 - Metabat uses information about the contig coverage and tetranucleotide frequency
 to classify contigs into bins. What are they? Why are they suitable features to use?
