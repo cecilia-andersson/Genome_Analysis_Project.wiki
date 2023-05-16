@@ -1,3 +1,9 @@
+<h3>Methods</h3>
+
+<h3>Results</h3>
+
+<h3>Discussion</h3>
+
 To think about:
 - What is the distribution of the counts per gene? Are most genes expressed? How
 many counts would indicate that a gene is expressed? <br>  
