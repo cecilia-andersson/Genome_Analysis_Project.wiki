@@ -1,5 +1,7 @@
 <h3>Methods</h3>
 
+I used BWA-MEM and SAMtools to map the RNA reads files from each location to each bin. After indexing the bins with BWA, I ran BWA-MEM using the bin's .fa file, mapping the forward and reverse RNA reads back to each bin iteratively. I did this separately for each location, ending up with two bam files of reads mapped to each bin. Again, I didn't want heavy .sam files, so I piped through to sort and index each with SAMtools, resulting in those aforementioned bam files.
+
 <h3>Results</h3>
 
 <h3>Discussion</h3>
