@@ -21,7 +21,7 @@ N(x) plot: Shows the percentage of contigs covered by a specific length
 <i>Intermediate steps that generate informative output about the assembly: I'm not really sure, but the intermediate contigs folder may have something to do with this?</i>
 
 - <u>How many contigs do you expect? How many do you obtain?</u>
-<i> Expected from paper: *** <br>  
+<i> Expected from paper: 161952 from D1 and 166148 from D3 <br>  
 Contigs obtained: 190396. Most (188607) contigs were not aligned to a reference genome available in the program, whereas 1199 and 659 contigs were aligned to two species of the aforementioned cyanobacteria. </i>
 
 - <u>What is the difference between a ‘contig’ and a ‘unitig’?</u>
