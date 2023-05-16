@@ -2,17 +2,48 @@
 
 <h3>Methods</h3>
 1. Copied soft link to data into folder
-2. Ran fastqc, took about 5 minutes
+2. Ran fastqc with ***PARAMS**, took about 5 minutes
 
 <h3>Results</h3>
 <ul>
 <li><strong>DNA Quality:</strong>
 </li>
+<img width="619" alt="Screen Shot 2023-05-16 at 3 25 28 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/c490b174-4407-41db-ab46-b1dbbc05cd33"> <br>  
+<i>DNA from site D1</i>
+<br>  
+<br>  
+
+ 
+<img width="667" alt="Screen Shot 2023-05-16 at 3 31 52 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/a944913d-cc55-4a40-8079-7567efb956e8">
+<br>  
+
+<i>DNA from site D3</i>
+<br>
+<br>
+
+
 <li><strong>RNA (untrimmed) Quality:</strong>
 </li>
 </ul>
 
+<img width="651" alt="Screen Shot 2023-05-16 at 3 36 46 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/84e62da8-42b3-4e9b-ae4c-f7a69d388cb7">
+
+<i>RNA from site D1</i>
+<br>  
+<br>  
+<img width="681" alt="Screen Shot 2023-05-16 at 3 37 42 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/270eae91-031d-4aef-b627-9690000a4a9a">
+
+<i>RNA from site D3</i>
+<br>  
+<br> 
+
+
 <h3>Discussion</h3>
+<i>For visualization, I've attached a quick summary of the FASTQC outputs for the forward reads at both sites, for both DNA and RNA. The reverse reads have similar quality scores in both RNA and DNA at both sites, and the entire reports can be found in the analysis tab. For the trimmed DNA data, the <strong>Per Base Sequence Quality Plot</strong> has good average quality scores (above 28) across the entire length of each sequence. The untrimmed RNA data, on the other hand, has some quality degradation at the ends of the sequences. This is expected, however, because noise due to phasing increases the more the plate is washed and re-flushed with new bases. Phasing occurs when a base in a cluster isn't fully washed, so it remains fluorescing the color of the previous base, as the other reads in the cluster fluoresce the color of the newly added base. The sequences in which this occurs will be out of step from the rest of the cluster by one (or more, if it happens multiple times in the same strand) base, which creates noise and makes the correct base more difficult to 'call'. The trimming step in analysis 2 will reduce some of this effect. <br> 
+<br>  
+<i>The RNA data is also flagged for having adapter sequences and "overrepresented sequences," which upon inspection are mostly adapter sequences. Though keeping adapters can have an impact on analyses down the line, I researched when trimming adapters is appropriate and decided not to do much trimming. This is because the purpose of the RNA-seq data in this study is to perform some expression analyses, in which case it would be detrimental to erroneously remove sequences which are overrepresented and not just adapters. Additionally, BWA-MEM performs some adapter trimming itself. (SORUCE: https://dnatech.genomecenter.ucdavis.edu/faqs/when-should-i-trim-my-illumina-reads-and-how-should-i-do-it/#:~:text=In%20case%20you%20are%20sequencing,pseudo%2Daligners%20should%20be%20used. , https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7671312/). </i> 
+</i>
+
 <ul>
 <li><strong>What is the structure of a FASTQ file?</strong>  
 </li>  
