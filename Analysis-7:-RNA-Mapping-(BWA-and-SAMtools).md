@@ -1,3 +1,9 @@
+<h3>Methods</h3>
+
+<h3>Results</h3>
+
+<h3>Discussion</h3>
+
 To think about:
 - What percentage of your reads map back to your contigs? Why do you think that
 is?
