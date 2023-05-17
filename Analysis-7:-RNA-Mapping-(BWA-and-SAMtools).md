@@ -16,18 +16,3 @@ is?
 
 <i>I don't know how to get this information, but I would guess that most reads do not map back to contigs because not all contigs were placed into bins (as discussed in the binning analysis). If some of these contigs actually contained functional coding sequences and were just difficult to associate with other contigs into a bin, there may still be reads from the RNA sample associated with those unbinned contigs. </i>
 
-
-
-- What potential issues can cause mRNA reads not to map properly to genes in the
-chromosome? Do you expect this to differ between prokaryotic and eukaryotic
-projects?
-** LECTURES **
-
-- What percentage of reads map to genes?
-
-** HTSEQ? **
-
-- How many reads do not map to genes? What does that mean? How does that
-relate to the type of sequencing data you are mapping?
-
-- What do you interpret from your read coverage differences across the genome?
