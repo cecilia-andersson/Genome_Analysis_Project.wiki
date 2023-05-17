@@ -4,11 +4,8 @@ First, I made a depth.txt file using BWA-MEM and samtools to use when binning wi
 After creating the depth text, I was able to run MetaBat using the contigs and depth text.
 
 
-<h3>Results</h3>
-
-
-
-<h3>Discussion</h3>
+<h3>Results & Discussion</h3>
+I obtained 48 total bins from this, and ran a quality check on each bin using CheckM. I realized a bit too late that I should have done a more in-depth analysis on the bin quality, as I initially looked at the .gff files of the bin quality individually to check GC content and confidence. (I focused on the taxonomy aspect, rather than the "analyze" and "qc" calls, which I later realized didn't give me all the info I wanted).
 
 
 
@@ -20,26 +17,7 @@ Tetranucleotide frequency: The frequency of the same four-base pairs appearing w
 
 - Check how many contigs you have in your metagenome assembly. And look at
 how many contigs are in your bins.
-<i>Contigs in assembly: <br>  
-Contigs in bins: ranging between ** and **
-</i>
+
 
 - Do the numbers add up? Is this expected? What does it mean?
 <i>The numbers do not quite add up, but this is expected. It's possible that some contigs do not properly fit into the bins, whether because the contigs themselves are chimeric or because there isn't a bin that the contig associates well with.</i>
-
-To think about:
-- How does CheckM estimate completeness of your genomes? And the
-contamination values? Do you think this reflects the actual completeness and
-contamination of your genomes?
-<i>****</i>
-
-- What is the difference between the estimates of “contamination” and
-“heterogeneity”?
-<i>*****</i>
-
-- How precise are the taxonomic ID’s you initially got?
-<i>Imprecise, at the *** level.</i>
-
-- Is it useful to have a rough ID of your assembled genome? Why?
-<i>Yes, because this information can give us the opportunity to perform more research on the traits of families identified (***)</i>
-
