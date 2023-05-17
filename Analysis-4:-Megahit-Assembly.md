@@ -3,19 +3,27 @@
 <h3>Methods</h3>
 The DNA assembly was performed using Megahit, with both forward and reverse paired DNA fastq files (from each location) used as inputs. The parameters I used were --kmin-1pass, which reduces the amount of memory used, and --kmin 65, --kmax 105, and --kstep 10, the same as described in the paper's methods. I initially considered using a metagenome-specific set of kmin/kmax/kstep parameters described in the Megahit manual, but after reading about it, I realized it was specific for very complex samples like soil. I would not expect samples from water several meters above the sea floor to have the same level of biodiversity as even seafloor soil samples.
 
-<h3>Results</h3>
+<h3>Results & Discussion</h3>
+<i>The output from Megahit itself is simply the contigs .fa file. When doing the quality analysis with QUAST, I was able to get more descriptive information about any species easily identified (2) at this stage, as well as information about the number of contigs, the lengths of the contigs, any misassemblies, and N50 and N75 statistics. </i> <br>
+<br>  
 
 
-<h3>Discussion</h3>
+<img width="457" alt="Screen Shot 2023-05-17 at 12 10 25 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/09be3b3d-3e9a-4981-aa0a-9650e2d88125">
+<img width="352" alt="Screen Shot 2023-05-17 at 12 10 39 PM" src="https://github.com/cecilia-andersson/Genome_Analysis_Project/assets/89799774/cacc2cd2-b976-4f57-9a5f-0fecee77f84d">
+
+<br>  
+<br>  
+
 
 To think about:
 - <u>What information can you get from the plots and reports given by the assembler (if
 you get any)?</u>
 
-<i>Kronas final taxonomy chart: gave some preliminary information about species present in the ecosystem-- from the parts of sequences it could identify, it suggested the sequences could belong to the Synechococcus genus, which is a cyanobacteria. <br>  
-Cumulative length plot: <br>  
-GC content plot: Shows that the contigs span a pretty wide range of GC content, with some as low as 20% and others as high as 80% GC, and most between 35%-60%. This could have implications for other analyses**? <br>  
-N(x) plot: Shows the percentage of contigs covered by a specific length 
+<i> I didn't receive any plots or reports directly from the assembler, but through MetaQUAST I was able to obtain:
+<br>  
+Kronas final taxonomy chart: gave some preliminary information about species present in the ecosystem-- from the parts of sequences it could identify, it suggested the sequences could belong to the Synechococcus genus, which is a cyanobacteria. <br>   
+GC content plot: Shows that the contigs span a pretty wide range of GC content, with some as low as 20% and others as high as 80% GC, and most between 35%-60%. <br>  
+N(x) plot: Shows the percentage of contigs covered by a specific length (of the identified species, which being only 2 here, was not very useful for me)
  </i>
 
 - <u>What intermediate steps generate informative output about the assembly?</u>
