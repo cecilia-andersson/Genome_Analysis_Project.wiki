@@ -2,7 +2,7 @@
 
 <h3>Methods</h3>
 1. Copied soft link to data into folder
-2. Ran fastqc with ***PARAMS**, took about 5 minutes
+2. Ran fastqc with default parameters for paired end reads, took about 5 minutes
 
 <h3>Results</h3>
 <ul>
