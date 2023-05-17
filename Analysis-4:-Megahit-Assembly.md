@@ -41,9 +41,7 @@ A <strong>scaffold</strong> is a set of contigs assembled in part by identifying
 
 - <u>What are the k-mers? What k-mer(s) should you use? What are the problems and
 benefits of choosing a small kmer? And a big k-mer?</u>
-<strong>K-mers</strong> are base sequences of a particular (k) length; for example, 3-mers would be ATC, ATG, ATT, ATA, ACC, ACT, ACG, ACA, etc. The size of k-mer you use is determined by balancing 
-Pros and cons of choosing a small kmer: ****
-Pros and cons of choosing a big kmer: *****
+<strong>K-mers</strong> are base sequences of a particular (k) length; for example, 3-mers would be ATC, ATG, ATT, ATA, ACC, ACT, ACG, ACA, etc.
 
 -<u>Some assemblers can include a read-correction step before doing the assembly. What is this step doing?</u>
 <i>A read correction step usually removes reads with low depth (not many reads with this sequence), with the justification that these reads are likely incorrect. In a metagenome analysis, I don't think this is done until the binning step? Because otherwise you risk removing entire species' sequences which don't have many representatives in the sample. You can't assume that low depth means low quality reads until you separate out the species.</i>
@@ -58,13 +56,6 @@ those?</u>
 <h4>Quality measure using QUAST</h4>
 
 To think about:
-- <u>What do measures like N50, N90, etc. mean? How can they help you evaluate the
-quality of your assembly? Which measure is the best to summarize the quality of
-the assembly (N50, number of ORFs, completeness, total size, longest contig ...)</u>
-<i>N50: 
-N90:
-These measures can help evaluate the quality of an assembly by ****
-The best measure to summarize the quality of the assembly is **. </i>
 
 - <u>How does your assembly compare with the reference assembly? What can have
 caused the differences?</u>
