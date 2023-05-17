@@ -14,8 +14,3 @@ I haven't yet gotten potential taxonomic IDs for the organisms present, but was 
 <h3>Discussion</h3>
 From the tree, it appears that two bins (43 and 6) are the most closely related, and that there are a few species (33, 1, and 30) which are more distantly related from the majority of organisms in the sample. Hopefully the second run of the classification code works prior to turn-in time, as it would be interesting to see just how different these outliers are from the main branch.
 
-
-To think about:
-- How precise are the taxonomic ID’s you got?
-- How could you improve them?
-- What are the implications of erroneous IDs to the analyses?
