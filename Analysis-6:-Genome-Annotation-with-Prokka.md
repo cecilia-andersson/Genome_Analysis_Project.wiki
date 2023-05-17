@@ -5,9 +5,9 @@ As an input, I used the fasta file from each bin (1.fa, 2.fa, etc) to run in pro
 Prokka outputs several files, including a .gff file of the sequences and annotations, a FASTA file (.faa) of protein coding genes, and a FASTA file of all genomic features (.ffn).
 
 <h3>Discussion</h3>
--lots of coding sequences identified
--for each bin, it seems there's at least one or two named proteins predicted, sometimes having to do with metabolism
--for each bin, there are also at least one rRNA, tRNA, or tmRNA.
+-lots of coding sequences identified<br>  
+-for each bin, it seems there's at least one or two named proteins predicted, sometimes having to do with metabolism<br>  
+-for each bin, there are also at least one rRNA, tRNA, or tmRNA.<br>  
 
 To think about:
 - What types of features are detected by the software? Which ones are more reliable
