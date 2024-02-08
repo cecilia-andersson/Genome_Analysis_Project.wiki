@@ -6,7 +6,7 @@
 
 <h3> Purpose of Study </h3>
 
-<em>This study relies on data and methods from the 2017 [paper](https://journals.asm.org/doi/10.1128/mBio.01017-17) listed above.</em>
+<em>This study relies on data and methods from the 2017 [paper](https://journals.asm.org/doi/10.1128/mBio.01017-17) listed above. Files and code are located in the 'master' branch.</em>
 
 Studying the factors which contribute to the seasonally occurring hypoxic "dead zone" in the northern Gulf of Mexico (nGOM) is integral to finding and proposing solutions to manage it. These seasonal "dead zones" occur when bacterioplankton and other small organisms use dissolved oxygen to metabolize the large amounts dead algae following an algal bloom, so it is important to characterize these (often unculturable) microorganisms, as well as their metabolic pathways contributing to this environmental depletion of dissolved oxygen (DO).
 In order to do this, I will perform a metagenomic analysis on the microorganisms from two of the six collection site locations used in this 2017 paper -- I will assemble and bin genomes to identify distinct species, perform functional annotation on the sequences to identify genes linked to metabolism, and use transcriptome analyses to predict metabolic pathways.
